@@ -1,12 +1,21 @@
 # Spam Email Classifier
 
-This project uses machine learning to classify emails as spam or not spam.
+A simple machine learning project that classifies emails as spam or not spam using Naive Bayes and Logistic Regression. Built with scikit-learn and Python.
 
-## How to Run
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run the script: `python spam_classifier.py`
+## 📦 Features
+- Text preprocessing and vectorization
+- Naive Bayes and Logistic Regression models
+- Accuracy and classification report
+- Confusion matrix visualization
+- Clean output files for documentation
 
-## Dataset
-Place your email dataset in the `data/` folder as `emails.csv`. It should have two columns: `text` and `label` (spam = 1, not spam = 0).
-## Evaluation
-See `report.txt` for detailed classification metrics.
+## 🛠️ Requirements
+- Python 3.x
+- scikit-learn
+- pandas
+- matplotlib
+- seaborn
+
+Install dependencies:
+```bash
+pip install -r requirements.txt
