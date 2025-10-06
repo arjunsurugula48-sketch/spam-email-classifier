@@ -1,3 +1,4 @@
+![Spam Email Classifier Banner](banner.png)
 # Spam Email Classifier
 
 A simple machine learning project that classifies emails as spam or not spam using Naive Bayes and Logistic Regression. Built with scikit-learn and Python.
